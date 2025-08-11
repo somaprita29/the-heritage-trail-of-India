@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The Heritage Trails of India</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1 class="site-title">The Heritage Trails of India</h1>
+            <!-- Large centered logo below the title -->
+            <img src="myphoto.jpg" alt="Heritage Trails Logo" class="site-logo" id="siteLogo" />
+            <nav class="top-nav">
+                <input id="search" type="search" placeholder="Search destinations (e.g., Kerala)" />
+                <select id="filter">
+          <option value="all">All destinations</option>
+          <option value="hill">Hills & Mountains</option>
+          <option value="spiritual">Spiritual</option>
+          <option value="beach">Beaches & Backwaters</option>
+          <option value="heritage">Heritage & Cities</option>
+        </select>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section id="destinations" class="section">
+            <div class="container">
+                <h2 class="section-title">Premium Destinations</h2>
+                <div id="grid" class="grid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="reviews" class="section light">
+            <div class="container">
+                <h2 class="section-title">What Our Travelers Say — 5★ Experiences</h2>
+                <div id="reviewsGrid" class="reviews-grid"></div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container about-card">
+                <h2>About Us</h2>
+                <p>At The Heritage Trails of India, we turn your travel dreams into unforgettable memories. From majestic mountains to serene beaches, royal palaces to vibrant festivals – we showcase India’s rich heritage and natural beauty with comfort,
+                    safety, and personal care.</p>
+                <p><strong>Discover India, the incredible way.</strong></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>The Heritage Trails of India</h3>
+                <p>Your trusted partner for exploring India's incredible heritage and natural beauty.</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>📍 Tollygunj, Behind Mahanayak Uttam Kumar Metro</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉️ info@heritagetrailsindia.com</p>
+            </div>
+            <div>
+                <h4>Legal</h4>
+                <p><strong>PAN:</strong> 897532475788</p>
+                <p>&copy; <span id="year"></span> The Heritage Trails of India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking / Info Modal -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-inner" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
